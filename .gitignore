@@ -1,0 +1,9 @@
+# Python virtual env
+.venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Logs (opcional)
+*.log
